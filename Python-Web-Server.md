@@ -1,7 +1,6 @@
-# Python Web Server
 This application is supposed to work as a bridge to the ESP32 application.
 
-### How To?
+## How To?
 
 **BETA**
 
