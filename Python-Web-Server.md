@@ -11,4 +11,4 @@ the same way you would start any Flask application. Namely:
 There are two routes currently available:
 `\on` and `\off`
 
-Use `\on` to order the ESP32 to add current to PIN13, and use `\off` to remove current to PIN13.
+Use `\on` to order the ESP32 to add current to PIN13, and use `\off` to remove current from PIN13.
