@@ -1,5 +1,3 @@
-# ESP32 LED Controller.
-
 This application is responsible for turning on/turning off Port 13 by receiving HTTP GET requests.
 
 ## How To?
